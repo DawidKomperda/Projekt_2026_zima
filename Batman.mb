@@ -1,0 +1,63 @@
+Wymagania:
+- Java
+- Python
+- Baza danych
+
+Aplikacja do zarzadzania placowkami mechanikow.
+
+Glowne podstawowe funkcje:
+(Java)
+- Zarzadzanie placowkami mechanikow (dodawanie, edytowanie, usuwanie) + przyjmowanie zamowien + raporty
+- Zarzadzanie pracownikami (dodawanie, edytowanie, usuwanie) + grafik dla danej placowki + system godzin + bonusy
+- Zarzadzanie pojazdami, (dodawanie + opis, edytowanie, usuwanie) + opis pracy + historia napraw + kosztorys + ilosc godzin pracy + klient
+- Multi threading.
+
+(Baza danych)
+- Utworzenie bazy danych placowki i sprzet, pracownicy i grafik, zlecenia i rozliczenia(3 bazy danych)
+- Zaprojektowanie struktury danych
+- Optymalizacja danych i zapytań SQL
+
+(Python)
+- Wizualacja danych z baz danych (wykresy, tabele, statystyki)
+- Obliczanie finansow (wyplaty pracownikow, zyski i straty placowki)
+- Analiza i stan magazynow na podstawie poprzednich miesiecy (czesci mniej lub wiecej zamawiane + ich zapas)
+- System komunikacji z klienetem (koszty + informacje + przypomnienie o zaplacie)
+- System obliczajacy koszt napraw na podstawie danych
+
+
+Szczegolowe Funkcje
+(Java) Dawid + Michal + Michal
+- Admin posiada wszystkie uprawnienia w systemie + moze dodawac, edytowac i usuwac menagerow, kierownikow i mechanikow.
+- Menager moze dodawac, edytowac i usuwac placowki mechanikow.
+- Menager przypisywac kierownikow do placowek mechanikow.
+- Menager zatwierdza i edytuje wnioski o zamowieniach czesci do magazynu glownego oraz do placowek mechanikow.
+- Menager ustala budzet dla placowek mechanikow.
+- Kierownik moze dodawac, edytowac i usuwac pracownikow w swojej placowce.
+- Kierownik ustala dni wolne, urlopy, chorobowe dla pracownikow w swojej placowce oraz  typ umowy (np. umowa o prace, umowa zlecenie, umowa B2B).
+- Kierownik tworzy grafik dla pracownikow w swojej placowce i ma wglad do ilosci godzin pracy pracownikow ich rodzaju (np. nadgodziny, urlopy, chorobowe) oraz bonusow.
+- Kierownik wysyla formy odnosnie wymaganych czesci do swojej placowki.
+- Ma on dostep do faktur oraz histori pojazdow.
+- System powiadamia o przewidywanym czasie oczekiwaniu na czesci w magazynie glownego oraz placowek mechanikow.
+- Mechanik dodaje, edytuje stan naprawy i usuwa pojazdy w swojej placowce.
+- Mechanik dodaje opis pracy, kosztorys, ilosc godzin pracy oraz klienta
+- Mechanik ma wglad do historii napraw pojazdu.
+- System automatycznie wysyla forme odnosnie wymaganych czesci wymaganych do naprawy pojazdu w placowce mechanika pod koniec dnia pracy.
+
+
+(Baza danych) Dawid + Michal + Kamil
+- Placowki i sprzet ( dane placowki i jakie czesci aktualnie posiada)
+- Pracownicy i grafik (dane pracownikow, ich grafiki, ilosc godzin pracy, bonusy, typ umowy, dni wolne, urlopy, chorobowe)
+- Zlecenia i rozliczenia (Główny system transakcyjny warsztatu: klienci, pojazdy, przyjęte zlecenia, wykonane usługi oraz wystawione faktury)
+- Rozmiar i typ danych w bazie danych (np. int, varchar, text, date, datetime, float).
+- Usuniete dane nigdy nie sa usuwane ale zaznaczone jako usuniete w bazie danych.
+- Optymalizacja danych i zapytan SQL w celu szybkiego wyszukiwania danych w bazie danych.
+
+
+
+(Python) Dawid + Michal
+- Utworzenie raportów finansowych oraz danych z baz danych w formie wizualizacji danych w osobnej aplikacji (np. wykresy, tabele, statystyki) + generacja pdf/csv
+- Obliczanie Wynagrodzen na podstawie danych z bazy danych (np. godzin pracy, bonusów, kosztorysów)
+- Analiza i ranking placowek na podstawie przychodow, kosztow oraz zysku wzgledem pracownikow
+- Analiza/Stan magazynow (Jakie czesci za najczesciej zamawiane, jakie sa mniej + ich stan w danych miesiacach)
+- Wysylanie powiadomien do klientow odnosnie kosztorysu / ukonczonego zlecenia i system przypomnien o terminach zaplat
+- Obliczanie kosztow naprawy na podstawie ceny + kosztow i zwrot tych danych do mechanika jako kosztorysu
